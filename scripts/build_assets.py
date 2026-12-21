@@ -111,3 +111,30 @@ for mode, t in THEMES.items():
 for n in "c cplusplus python typescript javascript html5 react tailwindcss nodedotjs express fastapi tensorflow scikitlearn openai mongodb mysql git github postman visualstudiocode vercel render".split():
     s = (NM/f"simple-icons/icons/{n}.svg").read_text().replace("<svg ", '<svg fill="#7d8590" ', 1)
     (OUT/"icons"/f"{n}.svg").write_text(s)
+
+# --- hero: the model asks before it decides ------------------------------
+def ask(t):
+    s = box(t,0,0,0,110,130,8,t["ink"]) + mark(t,16,16,8,78,78,t["mid"]) + mark(t,36,32,8,38,48,t["hi"]) + mark(t,16,108,8,54,8,t["mid"])
+    for k in range(3): s += box(t,170,10,k*30,100,100,12,t["mid"])
+    for i in range(3):
+        for j in range(3):
+            s += box(t,182+i*28,22+j*28,72,18,18,26 if (i,j)==(1,1) else 7, t["hi"] if (i,j)==(1,1) else t["mid"])
+    return s
+
+def tag(t, x, y):  # the confirmation prompt
+    return (f'<rect x="{x}" y="{y}" width="250" height="52" rx="6" fill="{t["plate"]}" stroke="{t["hi"]}" stroke-width="1.5"/>'
+            + text(x+22, y+33, "Is this right?", 21, t["ink"], M) + text(x+170, y+33, "Confirm", 17, t["hi"], M))
+
+for mode, t in THEMES.items():
+    for mob in (False, True):
+        w, h = (480, 650) if mob else (1200, 420)
+        s = text(0, 50, "Md Saif, Full Stack AI Engineer", 24, t["sub"], M)
+        size = 58 if mob else 74
+        lines = ["My models", "ask when", "they’re unsure."] if mob else ["My models ask", "when they’re", "unsure."]
+        for i, line in enumerate(lines):
+            s += text(-3, 138+i*size*1.06, line, size, t["hi"] if i == 2 else t["ink"], D, -1)
+        s += text(0, 615 if mob else 385, "SnapSearch category accuracy: 86% to 90%", 21, t["sub"])
+        s += place(ask(t), 240 if mob else 900, 480 if mob else 248, .9 if mob else 1.05)
+        s += tag(t, 115 if mob else 820, 310 if mob else 40)
+        name = f"banner-mobile-{mode}.svg" if mob else ("banner.svg" if mode == "light" else "banner-dark.svg")
+        save(name, w, h, "Md Saif, Full Stack AI Engineer. My models ask when they’re unsure.", s)
