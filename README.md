@@ -2,16 +2,25 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
   <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/banner-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Md Saif, Full Stack AI Engineer. I build web products and the models inside them." src="assets/banner.svg" width="100%">
+  <img alt="Md Saif, Full Stack AI Engineer. My models ask when they’re unsure. SnapSearch category accuracy went from 86% to 90%." src="assets/banner.svg" width="100%">
 </picture>
 
-<p>
-  <a href="https://github.com/08mdsaif">GitHub</a> &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/08mdsaif">LinkedIn</a> &nbsp;&nbsp;
-  <a href="mailto:mdsaifop1@gmail.com">mdsaifop1@gmail.com</a>
-</p>
+### A demo that works once is easy. I care about what happens when the model is wrong.
 
-I’m an Information Technology undergraduate at GGSIPU, New Delhi, graduating in 2027. I’ve interned twice building MERN applications, most recently an asset management system for the Airport Authority of India. My other focus is applied machine learning: fine-tuning vision models and putting them behind interfaces people can correct when the model is unsure.
+On SnapSearch, a team project, low-confidence predictions go back to the user to confirm. Accuracy on auto-accepted colour predictions went from 76% to 83%.
+
+<a href="mailto:mdsaifop1@gmail.com?subject=Opportunity%20for%20Md%20Saif"><b>Email me about a role</b></a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/08mdsaif">LinkedIn</a> &nbsp;&nbsp; <a href="https://github.com/08mdsaif">GitHub</a>
+
+## Why hire me
+
+| What your team needs | Where I’ve done it |
+| :-- | :-- |
+| **Someone who ships the whole feature** | React, Node.js, MongoDB and OpenAI in two apps with live demos |
+| **ML that reaches the product** | Fine-tuned MobileNetV2 on 16,897 images, paired with FashionCLIP |
+| **Experience with real workflows** | Asset management system at Airport Authority of India, with role-based dashboards |
+| **Strong fundamentals** | 350+ DSA problems on LeetCode, CGPA 8.7 |
+
+Information Technology undergraduate at GGSIPU, New Delhi, graduating in 2027.
 
 ## Selected work
 
